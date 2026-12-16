@@ -1,0 +1,33 @@
+{
+  "couple": { "bride": "Ananya", "groom": "Raghav", "joiner": "weds" },
+  "labels": {
+    "weddingOf": "The Wedding of", "clickToOpen": "Click to Open", "mantra": "॥ Shree Radhe Krishnaaya Namah ॥",
+    "son": "Son of", "daughter": "Daughter of", "scanForLocation": "Scan for Location", "openMaps": "Open in Google Maps"
+  },
+  "invitation": {
+    "heading": "With the Blessings of Our Elders",
+    "text": "Together with their families, we cordially invite you to celebrate the beginning of their forever."
+  },
+  "families": {
+    "title": "Our Families", "sub": "With the blessings of our elders and the love of our families",
+    "groomParents": { "father": "Mr. Suresh Kumar", "mother": "Mrs. Meena Suresh" },
+    "brideParents": { "father": "Mr. Rajesh Sharma", "mother": "Mrs. Kavita Sharma" },
+    "invite": "joyfully invite you to the wedding of their children"
+  },
+  "festivities": { "title": "Wedding Festivities" },
+  "events": [
+    { "name": "Haldi",   "icon": "haldi",   "date": "15 May 2027", "time": "10:00 AM" },
+    { "name": "Mehendi", "icon": "mehendi", "date": "15 May 2027", "time": "4:00 PM" },
+    { "name": "Sangeet", "icon": "sangeet", "date": "15 May 2027", "time": "7:00 PM" },
+    { "name": "Wedding", "icon": "wedding", "date": "16 May 2027", "time": "3:00 PM" }
+  ],
+  "ceremony": {
+    "title": "The Wedding Ceremony", "text": "We request the honour of your gracious presence as we tie the knot",
+    "day": "SUNDAY", "date": "16", "month": "MAY", "year": "2027", "time": "3:00 PM"
+  },
+  "venue": {
+    "title": "Venue & Location", "name": "The Windsong Estate Wedding Center", "city": "Bangalore, Karnataka",
+    "address": "Full street address here", "mapsLink": "https://maps.google.com/?q=Bangalore"
+  },
+  "closing": { "message": "We look forward to celebrating this special day with you", "thanks": "Thank You" }
+}

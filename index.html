@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2a1245"><title>Wedding Invitation</title>
+<link rel="stylesheet" href="css/style.css"></head>
+<body class="locked">
+<!-- data-art = file inside /assets. A missing file shows a dashed PLACEHOLDER box: temporary, NOT real artwork. -->
+<div id="sky" class="bg" data-art="hero/sky-bg.webp"></div>
+<div id="fx" aria-hidden="true"></div><div id="err" hidden></div><div id="phbadge" hidden></div>
+<section id="cover"><div class="card">
+<div class="bg" data-art="cover/card-texture.webp"></div>
+<div class="art" data-art="cover/radha-krishna-frame.webp" style="--w:86%;--h:44%;--l:-6%;--t:-2%"></div>
+<div class="art seal" data-art="cover/wax-seal.webp" style="--w:30%;--h:19%;--r:8%;--t:40%"></div>
+<div class="cvtext"><p data-bind="labels.weddingOf"></p><h1 class="script gold" id="cvNames"></h1>
+<button id="open" class="pill" data-bind="labels.clickToOpen"></button></div></div>
+<div class="bg clouds" data-art="cover/sky-clouds.webp"></div></section>
+<main id="main"><section class="scene hero" id="s1"><div class="art" data-art="hero/shrub-diya.webp" data-speed=".06" style="--w:46%;--h:34%;--l:0;--b:7%"></div>
+<div class="glow" style="left:16%;bottom:9%"></div>
+<div class="art fig" data-art="hero/radha-krishna.webp" data-speed=".03" style="--w:76%;--h:58%;--r:0;--b:4%"></div>
+<div class="txt" id="heroTxt"><div class="art feather" data-art="fx/peacock-feather.webp"></div><p class="mantra" data-bind="labels.mantra"></p>
+<h2 class="script gold big"><span data-bind="couple.bride"></span><i data-bind="couple.joiner"></i><span data-bind="couple.groom"></span></h2>
+<div class="orn"></div><p class="sm" data-bind="invitation.heading"></p><p class="sm soft" data-bind="invitation.text"></p></div><a class="down" href="#s2" aria-label="Scroll down"></a></section><section class="scene bridge" id="s2"><div class="bg fade" data-art="bridge/lotus-pond.webp" data-speed=".08"></div><a class="down" href="#s3" aria-label="Scroll down"></a></section><section class="scene" id="s3"><div class="pw rv"><div class="art frame" data-art="frames/families-arch.webp"></div><div class="panel"><div class="art feather" data-art="fx/peacock-feather.webp"></div><h2 class="script gold" data-bind="families.title"></h2>
+<p class="sm soft" data-bind="families.sub"></p><div class="orn"></div>
+<p class="lbl" data-bind="labels.son"></p><p class="nm"><span data-bind="families.groomParents.father"></span> &amp; <span data-bind="families.groomParents.mother"></span></p>
+<div class="orn"></div><p class="lbl" data-bind="labels.daughter"></p>
+<p class="nm"><span data-bind="families.brideParents.father"></span> &amp; <span data-bind="families.brideParents.mother"></span></p>
+<p class="sm soft" data-bind="families.invite"></p></div></div><a class="down" href="#s4" aria-label="Scroll down"></a></section><section class="scene bridge" id="s4"><div class="bg fade" data-art="bridge/pedestal-flute.webp" data-speed=".08"></div><a class="down" href="#s5" aria-label="Scroll down"></a></section><section class="scene fest" id="s5"><div class="pw rv"><div class="art frame" data-art="frames/festivities-arch.webp"></div><div class="panel"><h2 class="script gold" data-bind="festivities.title"></h2><div class="orn"></div><ul id="events"></ul></div></div><div class="art" data-art="festivities/krishna-back.webp" data-speed=".05" style="--w:60%;--h:34%;--r:0;--b:0"></div><a class="down" href="#s6" aria-label="Scroll down"></a></section><section class="scene bridge" id="s6"><div class="bg fade" data-art="ceremony/seated-by-water.webp" data-speed=".08"></div><a class="down" href="#s7" aria-label="Scroll down"></a></section><section class="scene" id="s7"><div class="pw rv"><div class="art frame" data-art="frames/ceremony-arch.webp"></div><div class="panel"><div class="art feather" data-art="fx/peacock-feather.webp"></div><h2 class="script gold" data-bind="ceremony.title"></h2>
+<p class="sm soft" data-bind="ceremony.text"></p><div class="date"><span class="box" data-bind="ceremony.day"></span>
+<span class="d" data-bind="ceremony.date"></span><span class="box"><b data-bind="ceremony.month"></b> <b data-bind="ceremony.year"></b></span></div>
+<span class="box time" data-bind="ceremony.time"></span></div></div><div class="stage rv"><div class="art" data-art="ceremony/mandap.webp" data-speed=".04" style="--w:100%;--h:100%;--l:0;--t:0"></div><div class="lights"></div></div><a class="down" href="#s8" aria-label="Scroll down"></a></section><section class="scene" id="s8"><div class="pw rv"><div class="art frame" data-art="frames/venue-arch.webp"></div><div class="panel"><h2 class="script gold" data-bind="venue.title"></h2>
+<div class="art vicon" data-art="venue/building-icon.webp"></div><p class="nm big2" data-bind="venue.name"></p>
+<p class="sm soft"><span data-bind="venue.city"></span><br><span data-bind="venue.address"></span></p>
+<a id="qrFrame" class="qrf" href="#" target="_blank" rel="noopener"><canvas id="qr" width="180" height="180"></canvas><small data-bind="labels.scanForLocation"></small></a>
+<a id="mapsBtn" class="pill" href="#" target="_blank" rel="noopener" data-bind="labels.openMaps"></a></div></div><div class="stage rv"><div class="art" data-art="venue/garden-night.webp" data-speed=".04" style="--w:100%;--h:100%;--l:0;--t:0"></div></div><a class="down" href="#s9" aria-label="Scroll down"></a></section><section class="scene closing" id="s9"><div class="bg" data-art="closing/dusk-garden.webp" data-speed=".06"></div>
+<div class="art fig" data-art="closing/couple-silhouette.webp" style="--w:50%;--h:30%;--l:25%;--b:16%"></div>
+<div class="txt low rv"><p class="sm" data-bind="closing.message"></p><div class="orn"></div>
+<h2 class="script gold big" data-bind="closing.thanks"></h2><p class="sm soft"><span data-bind="couple.bride"></span> &amp; <span data-bind="couple.groom"></span></p></div></section></main><script id="invitation-data" type="application/json">{
+  "couple": { "bride": "Ananya", "groom": "Raghav", "joiner": "weds" },
+  "labels": {
+    "weddingOf": "The Wedding of", "clickToOpen": "Click to Open", "mantra": "॥ Shree Radhe Krishnaaya Namah ॥",
+    "son": "Son of", "daughter": "Daughter of", "scanForLocation": "Scan for Location", "openMaps": "Open in Google Maps"
+  },
+  "invitation": {
+    "heading": "With the Blessings of Our Elders",
+    "text": "Together with their families, we cordially invite you to celebrate the beginning of their forever."
+  },
+  "families": {
+    "title": "Our Families", "sub": "With the blessings of our elders and the love of our families",
+    "groomParents": { "father": "Mr. Suresh Kumar", "mother": "Mrs. Meena Suresh" },
+    "brideParents": { "father": "Mr. Rajesh Sharma", "mother": "Mrs. Kavita Sharma" },
+    "invite": "joyfully invite you to the wedding of their children"
+  },
+  "festivities": { "title": "Wedding Festivities" },
+  "events": [
+    { "name": "Haldi",   "icon": "haldi",   "date": "15 May 2027", "time": "10:00 AM" },
+    { "name": "Mehendi", "icon": "mehendi", "date": "15 May 2027", "time": "4:00 PM" },
+    { "name": "Sangeet", "icon": "sangeet", "date": "15 May 2027", "time": "7:00 PM" },
+    { "name": "Wedding", "icon": "wedding", "date": "16 May 2027", "time": "3:00 PM" }
+  ],
+  "ceremony": {
+    "title": "The Wedding Ceremony", "text": "We request the honour of your gracious presence as we tie the knot",
+    "day": "SUNDAY", "date": "16", "month": "MAY", "year": "2027", "time": "3:00 PM"
+  },
+  "venue": {
+    "title": "Venue & Location", "name": "The Windsong Estate Wedding Center", "city": "Bangalore, Karnataka",
+    "address": "Full street address here", "mapsLink": "https://maps.google.com/?q=Bangalore"
+  },
+  "closing": { "message": "We look forward to celebrating this special day with you", "thanks": "Thank You" }
+}</script>
+<script src="js/vendor/qrcode.js"></script><script src="js/app.js"></script></body></html>
